@@ -3,7 +3,10 @@
 // No side effects: buildTop / buildBottom / writingMarkdown take a data object.
 // The daily generator (scripts/generate-dashboard.js) fetches real data and calls these.
 
-const W = 960, P = 40, RIGHT = W - P;
+// viewBox width == GitHub content box width, so x=0 maps exactly onto the
+// markdown text left edge (image is displayed at width:100%). No internal
+// side padding => SVG rows and native markdown line up on GitHub.
+const W = 960, P = 0, RIGHT = W - P;
 const MONO = "ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace";
 
 const PAL = {
@@ -142,8 +145,9 @@ function buildBottom(d, theme) {
 }
 
 function writingMarkdown(d) {
-  const lines = d.articles.map(([date,title,url]) => `- ${date} · [${title}](${url})`);
-  return `### Latest writing\n\n${lines.join('\n')}\n`;
+  // plain lines (no <ul> indent) so they share the exact left edge with the SVGs
+  const lines = d.articles.map(([date,title,url]) => `${date} · [${title}](${url})`);
+  return `### Latest writing\n\n${lines.join('<br>\n')}\n`;
 }
 
 module.exports = { buildTop, buildBottom, writingMarkdown, PAL, W, P, RIGHT, MONO };
