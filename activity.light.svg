@@ -1,24 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="422" viewBox="0 0 960 422">
-<rect width="960" height="422" fill="#f5f5f5" rx="6"/>
 <text x="28" y="46" fill="#2f3437" font-size="28" font-family="system-ui,-apple-system,sans-serif" font-weight="600">Recent Stars</text>
-<text x="28" y="82" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2d ago</text>
+<text x="28" y="82" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2d ago</text>
 <text x="183" y="82" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">ZiZc3/VI-Patch</text>
-<text x="28" y="116" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">8d ago</text>
+<text x="28" y="116" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">8d ago</text>
 <text x="183" y="116" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">EL4CTEO/fast-anything</text>
-<text x="28" y="150" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">10d ago</text>
+<text x="28" y="150" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">10d ago</text>
 <text x="183" y="150" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">yetone/magpie</text>
-<text x="28" y="184" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">21d ago</text>
+<text x="28" y="184" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">21d ago</text>
 <text x="183" y="184" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">HKUDS/CLI-Anything</text>
-<text x="28" y="218" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-10-05</text>
+<text x="28" y="218" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-10-05</text>
 <text x="183" y="218" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">Droid-Deck/DroidDeck</text>
-<text x="28" y="252" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-29</text>
+<text x="28" y="252" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-29</text>
 <text x="183" y="252" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">iisu-network/iiSU</text>
-<text x="28" y="286" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
+<text x="28" y="286" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
 <text x="183" y="286" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">0x1428571429/English-for-Software-Product-Development</text>
-<text x="28" y="320" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
+<text x="28" y="320" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
 <text x="183" y="320" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">frappe/books</text>
-<text x="28" y="354" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
+<text x="28" y="354" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
 <text x="183" y="354" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">shanraisshan/claude-code-best-practice</text>
-<text x="28" y="388" fill="#888888" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
+<text x="28" y="388" fill="#6e6e6e" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace" dominant-baseline="central">2026-07-26</text>
 <text x="183" y="388" fill="#2f3437" font-size="16" font-family="system-ui,-apple-system,sans-serif" dominant-baseline="central">uheartbeast/youtube-tutorials</text>
 </svg>
