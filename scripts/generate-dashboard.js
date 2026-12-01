@@ -1,225 +1,232 @@
+'use strict';
+// Daily generator for the 0x142857 profile dashboard.
+// Fetches GitHub + blog data, renders dash-top / dash-bottom SVGs and the
+// clickable "Latest writing" markdown block inside README.md.
 const fs = require('fs');
+const path = require('path');
 const https = require('https');
+const { buildTop, buildBottom, writingMarkdown } = require('./dashboard-render');
 
 const TOKEN = process.env.METRICS_TOKEN || '';
 const USER = '0x1428571429';
 const NAME = '0x142857';
-const STAR_LIMIT = 10;
+const ROOT = path.join(__dirname, '..');
+const ARTICLES = 8, STAR_LIMIT = 10;
 
-const C = {
-  dark: { text: '#e8e8e8', dim: '#8b8b8b', border: '#2a2a2a' },
-  light: { text: '#2f3437', dim: '#6e6e6e', border: '#e8e8e8' },
-};
+const now = new Date();
+const DAY = 86400000;
 
-const MONO = "ui-monospace,Menlo,Consolas,monospace";
-const SANS = "system-ui,-apple-system,sans-serif";
-const W = 960;
-const P = 28;
-const IH = 34;
-const LH = 21;
-const TITLE_MAX = 88;
-const TITLE_LINES = 2;
-
+// ---------- http ----------
 function fetchJSON(url, tok, extra) {
-  const o = { headers: { 'User-Agent': 'gen', ...(extra||{}) } };
+  const o = { headers: { 'User-Agent': 'dashboard-gen', ...(extra||{}) } };
   if (tok) o.headers['Authorization'] = `Bearer ${tok}`;
   return new Promise((res, rej) => {
-    https.get(url, o, r => { let d = ''; r.on('data', c => d += c); r.on('end', () => { try { res(JSON.parse(d)); } catch(e) { rej(e); } }); }).on('error', rej);
+    https.get(url, o, r => {
+      let d = ''; r.on('data', c => d += c);
+      r.on('end', () => { try { res(JSON.parse(d)); } catch (e) { rej(e); } });
+    }).on('error', rej);
   });
 }
-
 function fetchText(url) {
   return new Promise((res, rej) => {
-    https.get(url, { headers: { 'User-Agent': 'gen' } }, r => { let d = ''; r.on('data', c => d += c); r.on('end', () => res(d)); }).on('error', rej);
+    https.get(url, { headers: { 'User-Agent': 'dashboard-gen' } }, r => {
+      let d = ''; r.on('data', c => d += c); r.on('end', () => res(d));
+    }).on('error', rej);
   });
 }
+const unesc = s => String(s)
+  .replace(/<!\[CDATA\[|\]\]>/g, '')
+  .replace(/&#8217;|&#039;/g, "'").replace(/&#8216;/g, "'")
+  .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&#8211;/g, '–').replace(/&#8212;/g, '—').trim();
 
+// ---------- fetchers ----------
+async function fetchUser() { return fetchJSON(`https://api.github.com/users/${USER}`, TOKEN).catch(() => null); }
+async function fetchRepos() {
+  const r = await fetchJSON(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated`, TOKEN).catch(() => []);
+  return Array.isArray(r) ? r : [];
+}
 async function fetchRecentStars(tok) {
   const out = [];
   for (let page = 1; page <= 5 && out.length < STAR_LIMIT; page++) {
     const items = await fetchJSON(
       `https://api.github.com/users/${USER}/starred?sort=created&direction=desc&per_page=100&page=${page}`,
-      tok,
-      { 'Accept': 'application/vnd.github.star+json' }
-    ).catch(()=>[]);
+      tok, { 'Accept': 'application/vnd.github.star+json' }
+    ).catch(() => []);
     if (!Array.isArray(items) || !items.length) break;
-    for (const it of items) {
-      if (!it.starred_at) continue;
-      out.push({ at: it.starred_at, repo: it.repo || it });
-      if (out.length >= STAR_LIMIT) break;
-    }
+    for (const it of items) { if (!it.starred_at) continue; out.push({ at: it.starred_at, repo: it.repo || it }); if (out.length >= STAR_LIMIT) break; }
     if (items.length < 100) break;
   }
   return out;
 }
-
-function pickQuote(quotes) {
-  if(!quotes||!quotes.length) return null;
-  const i=Math.floor(Math.random()*quotes.length);
-  return quotes[i];
+async function fetchEvents() {
+  const e = await fetchJSON(`https://api.github.com/users/${USER}/events/public?per_page=50`, TOKEN).catch(() => []);
+  return Array.isArray(e) ? e : [];
 }
+async function fetchContributions() {
+  // public, no-auth service; returns per-day counts for the last year
+  const r = await fetchJSON(`https://github-contributions-api.jogruber.de/v4/${USER}?y=last`, '').catch(() => null);
+  if (!r || !Array.isArray(r.contributions)) return null;
+  return r;
+}
+async function fetchRSS() { return fetchText('https://time-friend.com/en/index.xml').catch(() => ''); }
+async function fetchQuotes() { return fetchJSON('https://time-friend.com/data/quotes.json', '').catch(() => null); }
 
+// ---------- transforms ----------
+const fmt = n => Number(n).toLocaleString('en-US');
+function ago(iso) {
+  const m = Math.floor((now - new Date(iso)) / 60000);
+  if (m < 60) return m + 'm ago';
+  const h = Math.floor(m / 60); if (h < 24) return h + 'h ago';
+  const d = Math.floor(h / 24);
+  return d < 30 ? d + 'd ago' : new Date(iso).toISOString().slice(0, 10);
+}
 function parseRSS(x) {
-  const r = [];
-  const re = /<item>([\s\S]*?)<\/item>/g;
-  let m;
-  while ((m = re.exec(x))) {
-    const t = (m[1].match(/<title>(.*?)<\/title>/)||[])[1]||'';
-    const d = (m[1].match(/<pubDate>(.*?)<\/pubDate>/)||[])[1]||'';
-    r.push({ title: t.replace(/<!\[CDATA\[|\]\]>/g,'')||'-', date: d ? new Date(d).toISOString().slice(0,10) : '-' });
+  const out = [];
+  const re = /<item>([\s\S]*?)<\/item>/g; let m;
+  while ((m = re.exec(x)) && out.length < ARTICLES) {
+    const title = unesc((m[1].match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
+    const link = unesc((m[1].match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
+    const d = (m[1].match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '';
+    if (!title) continue;
+    out.push([d ? new Date(d).toISOString().slice(0, 10) : '', title, link]);
   }
-  return r.slice(0, 10);
+  return out;
 }
-
-function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-function tr(s, n) { if(!s) return '-'; return s.length <= n ? s : s.slice(0,n-1)+'…'; }
-function wrap(s, maxW, maxLines) {
-  if (!s) return ['-'];
-  const cw = c => c.charCodeAt(0) > 0x2e80 ? 2 : 1;
-  const width = t => [...t].reduce((a,c)=>a+cw(c),0);
-  const words = String(s).trim().split(/\s+/);
-  const lines = [];
-  let cur = '', remaining = false;
-  for (let wi = 0; wi < words.length; wi++) {
-    let piece = words[wi];
-    while (width(piece) > maxW) {
-      if (cur) { if (lines.length < maxLines) lines.push(cur); cur = ''; }
-      let part = '', w = 0, i = 0;
-      for (const c of piece) { const x = cw(c); if (w + x > maxW) break; part += c; w += x; i++; }
-      if (lines.length < maxLines) lines.push(part);
-      piece = piece.slice(i);
-    }
-    if (!piece) continue;
-    if (lines.length >= maxLines) { remaining = true; break; }
-    const cand = cur ? cur + ' ' + piece : piece;
-    if (width(cand) <= maxW) cur = cand;
-    else { if (lines.length < maxLines) lines.push(cur); cur = piece; }
-    if (lines.length >= maxLines) { if (wi < words.length - 1) remaining = true; break; }
+function aggregateActivity(events) {
+  const keep = ['PushEvent', 'ReleaseEvent', 'CreateEvent', 'PullRequestEvent'];
+  const map = {};
+  for (const x of events) {
+    if (!keep.includes(x.type)) continue;
+    const full = (x.repo && x.repo.name) || '';
+    if (!full) continue;
+    const short = full.startsWith(USER + '/') ? full.slice(USER.length + 1) : full;
+    map[short] = map[short] || { p: 0, rel: 0, cr: 0, pr: 0, last: x.created_at };
+    if (x.type === 'PushEvent') map[short].p++;
+    if (x.type === 'ReleaseEvent') map[short].rel++;
+    if (x.type === 'CreateEvent') map[short].cr++;
+    if (x.type === 'PullRequestEvent') map[short].pr++;
+    if (new Date(x.created_at) > new Date(map[short].last)) map[short].last = x.created_at;
   }
-  if (cur) { if (lines.length < maxLines) lines.push(cur); else remaining = true; }
-  if (remaining && lines.length) lines[lines.length-1] += '…';
-  return lines;
-}
-function fmt(n) { if(n==null||isNaN(n)) return '-'; return n>=1000?(n/1000).toFixed(1)+'k':String(n); }
-function ago(d) {
-  try {
-    const df=Date.now()-d.getTime(), m=Math.floor(df/60000);
-    if(m<60) return m+'m ago'; const h=Math.floor(m/60);
-    if(h<24) return h+'h ago'; const dd=Math.floor(h/24);
-    return dd<30?dd+'d ago':d.toISOString().slice(0,10);
-  } catch(e) { return '-'; }
-}
-
-function evDesc(s) {
-  return (s.repo?.full_name)||(s.repo?.name)||'';
-}
-
-const LC = {JavaScript:'#f0db4f',TypeScript:'#2f74c0',HTML:'#e44d26',CSS:'#264de4',Vue:'#41b883',Python:'#3572A5',Shell:'#666666','C++':'#004482'};
-
-function make(name, theme, h, draw) {
-  const t = C[theme];
-  let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}">\n`;
-  svg += draw(t);
-  svg += '</svg>';
-  fs.writeFileSync(name, svg);
-}
-
-// === HEADER ===
-function genHeader(theme, u, quote, totalStars) {
-  const stats=[
-    ['stars', u ? fmt(totalStars||0) : '-'],
-    ['repos', u ? fmt(u.public_repos||0) : '-'],
-    ['followers', u ? fmt(u.followers||0) : '-'],
-  ];
-  const hasQuote = quote && quote.en;
-  const h = hasQuote ? 165 : 100;
-
-  make(`header.${theme}.svg`, theme, h, t => {
-    let o = '';
-    o += `<text x="${P}" y="42" fill="${t.text}" font-size="28" font-family="${SANS}" font-weight="600">There is no place like 127.0.0.1</text>\n`;
-    if(hasQuote) {
-      o+=`<text x="${P}" y="76" fill="${t.dim}" font-size="16" font-family="${SANS}">${esc(tr(quote.en,75))}</text>\n`;
-      o+=`<text x="${P}" y="98" fill="${t.dim}" font-size="16" font-family="${MONO}">${esc('—— '+quote.author)}</text>\n`;
-    }
-    const lineY = hasQuote ? 124 : 76;
-    const statY = lineY + 24;
-    o += `<line x1="${P}" y1="${lineY}" x2="${W-P}" y2="${lineY}" stroke="${t.border}" stroke-width="1"/>\n`;
-
-    stats.forEach(([l,v],i)=>{
-      const sx=P+i*180;
-      o+=`<text x="${sx}" y="${statY}" fill="${t.text}" font-size="16" font-family="${MONO}">${v}</text>\n`;
-      o+=`<text x="${sx+35}" y="${statY}" fill="${t.dim}" font-size="16" font-family="${MONO}">${l}</text>\n`;
+  return Object.entries(map)
+    .sort((a, b) => new Date(b[1].last) - new Date(a[1].last))
+    .slice(0, 3)
+    .map(([repo, v]) => {
+      const parts = [];
+      if (v.p) parts.push(`${v.p} push${v.p > 1 ? 'es' : ''}`);
+      if (v.rel) parts.push(`${v.rel} release${v.rel > 1 ? 's' : ''}`);
+      if (v.cr) parts.push(`${v.cr} branch${v.cr > 1 ? 'es' : ''}`);
+      if (v.pr) parts.push(`${v.pr} PR${v.pr > 1 ? 's' : ''}`);
+      return [repo, parts.join(' · '), ago(v.last)];
     });
-    return o;
-  });
 }
-
-const LCOL = 155;
-
-function genList(theme, name, file, items) {
-  if(!items.length) return;
-  const rows = items.map(it => ({ left: it.left, lines: wrap(it.right, TITLE_MAX, TITLE_LINES) }));
-  const h = 82 + rows.reduce((s,r)=>s+IH+(r.lines.length-1)*LH, 0);
-  make(`${file}.${theme}.svg`, theme, h, t => {
-    let o = `<text x="${P}" y="46" fill="${t.text}" font-size="28" font-family="${SANS}" font-weight="600">${name}</text>\n`;
-    let by = 82;
-    rows.forEach(r=>{
-      o+=`<text x="${P}" y="${by}" fill="${t.dim}" font-size="16" font-family="${MONO}" dominant-baseline="central">${esc(r.left)}</text>\n`;
-      r.lines.forEach((ln,li)=>{
-        o+=`<text x="${P+LCOL}" y="${by+li*LH}" fill="${t.text}" font-size="16" font-family="${SANS}" dominant-baseline="central">${esc(ln)}</text>\n`;
-      });
-      by += IH + (r.lines.length-1)*LH;
-    });
-    return o;
-  });
-}
-
-function genBlog(theme, posts) {
-  genList(theme, 'Articles', 'blog', posts.map(p=>({left:p.date, right:p.title})));
-}
-
-function genActivity(theme, stars) {
-  const items = stars.length ? stars.slice(0,STAR_LIMIT).map(s=>({left:ago(new Date(s.at)), right:evDesc(s)})) : [{left:'-', right:'Starred repos will appear here'}];
-  genList(theme, 'Recent Stars', 'activity', items);
-}
-
-function genProjects(theme, repos) {
-  const sorted = Array.isArray(repos)&&repos.length ? repos.filter(r=>!r.fork).sort((a,b)=>b.stargazers_count-a.stargazers_count).slice(0,5) : [];
-  const items = sorted.length ? sorted.map(r=>({left:'★ '+fmt(r.stargazers_count||0), right:r.name})) : [{left:'★ 0', right:'time-friend.com'}];
-  genList(theme, 'Projects', 'project', items);
+function contributionStats(c) {
+  if (!c) return [['contributions', '—'], ['current streak', '—'], ['best day', '—'], ['active days', '—']];
+  const days = c.contributions;
+  const total = (c.total && c.total.lastYear) || days.reduce((a, d) => a + (d.count || 0), 0);
+  let best = 0, active = 0, cur = 0;
+  for (const d of days) { const n = d.count || 0; if (n > 0) { active++; if (n > best) best = n; } }
+  for (let i = days.length - 1; i >= 0; i--) { if ((days[i].count || 0) > 0) cur++; else break; }
+  return [['contributions', fmt(total)], ['current streak', cur + 'd'], ['best day', fmt(best)], ['active days', fmt(active)]];
 }
 
 async function main() {
-  console.log('Fetching...');
-  let u, repos, events, rss, quotes;
-  try {
-    [u, repos, rss, quotes] = await Promise.all([
-      fetchJSON(`https://api.github.com/users/${USER}`, TOKEN).catch(()=>null),
-      fetchJSON(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated`, TOKEN).catch(()=>[]),
-      fetchText('https://time-friend.com/en/index.xml').catch(()=>''),
-      fetchJSON('https://time-friend.com/data/quotes.json', '').catch(()=>null),
-    ]);
-    events = await fetchRecentStars(TOKEN).catch(()=>[]);
-  } catch(e) { u=null; repos=[]; events=[]; rss=''; quotes=null; }
+  console.log('Fetching…');
+  const [user, repos] = await Promise.all([fetchUser(), fetchRepos()]);
+  const [stars, events, contributions, rss, quotes] = await Promise.all([
+    fetchRecentStars(TOKEN), fetchEvents(), fetchContributions(), fetchRSS(), fetchQuotes(),
+  ]);
 
-  console.log('Processing...');
-  const stars = Array.isArray(repos)?repos.reduce((s,r)=>s+(r.stargazers_count||0),0):0;
-  const langs = {};
-  if(Array.isArray(repos)) repos.forEach(r=>{if(r.language) langs[r.language]=(langs[r.language]||0)+1;});
-  const posts = parseRSS(rss);
-  const evs = Array.isArray(events)?events:[];
-  const quote = pickQuote(quotes);
+  // stats
+  const totalStars = repos.reduce((a, r) => a + (r.stargazers_count || 0), 0);
+  const createdYear = user && user.created_at ? new Date(user.created_at).getFullYear() : '';
+  const daysCoding = user && user.created_at ? Math.floor((now - new Date(user.created_at)) / DAY) : '';
 
-  console.log('Generating...');
-  for(const theme of['dark','light']){
-    genHeader(theme, u, quote, stars);
-    genBlog(theme, posts);
-    genActivity(theme, evs);
-    genProjects(theme, repos);
-    console.log(`  ${theme} done`);
+  // languages
+  const lc = {}; repos.forEach(r => { if (r.language) lc[r.language] = (lc[r.language] || 0) + 1; });
+  let langs = Object.entries(lc).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  if (!langs.length) langs = [['—', 1]];
+
+  // projects (top by stars, non-fork)
+  const projects = repos.filter(r => !r.fork).sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0)).slice(0, 4)
+    .map(r => [String(r.stargazers_count || 0), r.name]);
+  if (!projects.length) projects.push(['0', 'time-friend.com']);
+
+  // recent stars rows
+  const starRows = (stars.length ? stars : []).slice(0, STAR_LIMIT)
+    .map(s => [ago(s.at), (s.repo && (s.repo.full_name || s.repo.name)) || '']);
+
+  // activity rows
+  const activity = aggregateActivity(events);
+  let activityWindow = 'recent';
+  if (activity.length) {
+    const ages = activity.map(a => Math.floor((now - new Date(events.find(e => ((e.repo && e.repo.name || '').endsWith(a[0])))?.created_at || now)) / DAY)).filter(n => n >= 0);
+    const maxd = Math.max(...ages, 0);
+    activityWindow = maxd ? `last ${maxd + 1} days` : 'recent';
   }
-  console.log('All OK!');
+
+  // articles + quote (quote chosen deterministically per UTC day so reruns are stable)
+  const articles = parseRSS(rss);
+  const qi = (Array.isArray(quotes) && quotes.length) ? Math.floor(now.getTime() / DAY) % quotes.length : -1;
+  const q = qi >= 0 ? quotes[qi] : null;
+  const quote = q && q.en ? { en: q.en, zh: q.zh || '', by: q.author || '' } : { en: 'Talk is cheap. Show me the code.', zh: '空谈无益，放码过来。', by: 'Linus Torvalds' };
+
+  const data = {
+    handle: NAME, full: USER, since: createdYear || '2014',
+    role: 'Software engineer. Writes about emulation, on-chain systems, and coding agents.',
+    tagline: 'There is no place like 127.0.0.1',
+    stats: [['stars', fmt(totalStars)], ['repos', fmt(user ? user.public_repos : repos.length)], ['followers', fmt(user ? user.followers : 0)], ['following', fmt(user ? user.following : 0)]],
+    year: contributionStats(contributions),
+    langs, activity, activityWindow,
+    stars: starRows.length ? starRows : [['—', 'no recent stars']],
+    projects, quote,
+    built: now.toISOString().slice(0, 10),
+    daysCoding: daysCoding || 0,
+    articles,
+  };
+
+  // ---------- render + write ----------
+  console.log('Rendering…');
+  const write = (f, s) => fs.writeFileSync(path.join(ROOT, f), s);
+  write('dash-top.dark.svg', buildTop(data, 'dark'));
+  write('dash-top.light.svg', buildTop(data, 'light'));
+  write('dash-bottom.dark.svg', buildBottom(data, 'dark'));
+  write('dash-bottom.light.svg', buildBottom(data, 'light'));
+  const md = writingMarkdown(data);
+  write('writing.md', md);
+
+  // update README between markers
+  const readmePath = path.join(ROOT, 'README.md');
+  const START = '<!-- DASH:START -->', END = '<!-- DASH:END -->';
+  const block =
+`${START}
+<a href="https://time-friend.com/en/" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dash-top.dark.svg">
+    <img src="dash-top.light.svg" alt="0x142857 — overview, stats, languages" width="100%">
+  </picture>
+</a>
+
+${md.trimEnd()}
+
+<a href="https://github.com/${USER}?tab=repositories" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dash-bottom.dark.svg">
+    <img src="dash-bottom.light.svg" alt="0x142857 — activity, stars, repositories" width="100%">
+  </picture>
+</a>
+${END}`;
+  let readme = '';
+  try { readme = fs.readFileSync(readmePath, 'utf8'); } catch (e) {}
+  if (readme.includes(START) && readme.includes(END)) {
+    readme = readme.replace(new RegExp(`${START}[\\s\\S]*?${END}`), block);
+  } else {
+    readme = block + '\n';
+  }
+  fs.writeFileSync(readmePath, readme);
+
+  console.log(`Done. stars=${totalStars} repos=${repos.length} langs=${langs.length} activity=${activity.length} articles=${articles.length}`);
 }
 
-if (require.main === module) main().catch(e=>{console.error(e);process.exit(1);});
-module.exports = { wrap };
+if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
+module.exports = { parseRSS, aggregateActivity, contributionStats, ago };

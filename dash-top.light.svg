@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-label="0x142857 developer dashboard">
+<text x="40" y="40" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="start" letter-spacing="0.3">github.com/0x1428571429  ·  since 2014</text>
+<text x="920" y="40" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#767676" font-weight="400" text-anchor="end" letter-spacing="0.5">1/7 = 0.142857…</text>
+<text x="840" y="62" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">×1</text>
+<text x="920" y="62" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="1">142857</text>
+<text x="840" y="77" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">×2</text>
+<text x="920" y="77" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="1">285714</text>
+<text x="840" y="92" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">×3</text>
+<text x="920" y="92" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="1">428571</text>
+<text x="840" y="107" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">×4</text>
+<text x="920" y="107" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="1">571428</text>
+<text x="840" y="122" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">×5</text>
+<text x="920" y="122" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="1">714285</text>
+<text x="840" y="137" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">×6</text>
+<text x="920" y="137" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="1">857142</text>
+<text x="40" y="78" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="36" fill="#2f3437" font-weight="600" text-anchor="start" letter-spacing="-0.5">0x142857</text>
+<text x="40" y="104" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start">Software engineer. Writes about emulation, on-chain systems, and coding agents.</text>
+<style>
+  .tlreveal{width:0;animation:tlr 2.2s steps(32,end) .25s forwards}
+  @keyframes tlr{from{width:0}to{width:384.00000000000006px}}
+  .tlcur{transform:translateX(0);animation:tlm 2.2s steps(32,end) .25s forwards, tlblink .9s step-end 2.45s infinite}
+  @keyframes tlm{from{transform:translateX(0)}to{transform:translateX(386.00000000000006px)}}
+  @keyframes tlblink{0%,100%{opacity:1}50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.tlreveal{animation:none;width:384.00000000000006px}.tlcur{animation:none;transform:translateX(386.00000000000006px)}}
+</style>
+<defs><clipPath id="tlclip"><rect class="tlreveal" x="40" y="114" width="0" height="30"/></clipPath></defs>
+<text x="40" y="138" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#2f3437" clip-path="url(#tlclip)">There is no place like 127.0.0.1</text>
+<rect class="tlcur" x="40" y="119" width="10" height="24" fill="#2f3437"/>
+<line x1="40" y1="164" x2="920" y2="164" stroke="#e6e6e6" stroke-width="1"/>
+<text x="40" y="203" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">4</text>
+<text x="40" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">stars</text>
+<line x1="260" y1="182" x2="260" y2="222" stroke="#e6e6e6" stroke-width="1"/>
+<text x="276" y="203" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">14</text>
+<text x="276" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">repos</text>
+<line x1="480" y1="182" x2="480" y2="222" stroke="#e6e6e6" stroke-width="1"/>
+<text x="496" y="203" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">567</text>
+<text x="496" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">followers</text>
+<line x1="700" y1="182" x2="700" y2="222" stroke="#e6e6e6" stroke-width="1"/>
+<text x="716" y="203" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">66</text>
+<text x="716" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">following</text>
+<line x1="40" y1="244" x2="920" y2="244" stroke="#e6e6e6" stroke-width="1"/>
+<text x="40" y="272" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="start" letter-spacing="0.4">this year</text>
+<text x="920" y="272" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#767676" font-weight="400" text-anchor="end">from public contributions</text>
+<text x="40" y="312" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">3,100</text>
+<text x="40" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">contributions</text>
+<line x1="260" y1="286" x2="260" y2="320" stroke="#e6e6e6" stroke-width="1"/>
+<text x="276" y="312" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">76d</text>
+<text x="276" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">current streak</text>
+<line x1="480" y1="286" x2="480" y2="320" stroke="#e6e6e6" stroke-width="1"/>
+<text x="496" y="312" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">685</text>
+<text x="496" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">best day</text>
+<line x1="700" y1="286" x2="700" y2="320" stroke="#e6e6e6" stroke-width="1"/>
+<text x="716" y="312" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#2f3437" font-weight="600" text-anchor="start">142</text>
+<text x="716" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">active days</text>
+<line x1="40" y1="348" x2="920" y2="348" stroke="#e6e6e6" stroke-width="1"/>
+<text x="40" y="384" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#2f3437" font-weight="600" text-anchor="start">Languages</text>
+<text x="920" y="384" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#767676" font-weight="400" text-anchor="end">primary language across public repos</text>
+<rect x="40.0" y="400" width="248.0" height="10" fill="#2f3437" opacity="0.92"/>
+<rect x="291.0" y="400" width="248.0" height="10" fill="#2f3437" opacity="0.74"/>
+<rect x="542.0" y="400" width="124.0" height="10" fill="#2f3437" opacity="0.56"/>
+<rect x="669.0" y="400" width="124.0" height="10" fill="#2f3437" opacity="0.42"/>
+<rect x="796.0" y="400" width="124.0" height="10" fill="#2f3437" opacity="0.3"/>
+<rect x="40" y="422" width="8" height="8" fill="#2f3437" opacity="0.92"/>
+<text x="54" y="430" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="start">JavaScript 2</text>
+<rect x="166.39999999999998" y="422" width="8" height="8" fill="#2f3437" opacity="0.74"/>
+<text x="180.39999999999998" y="430" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="start">Python 2</text>
+<rect x="264" y="422" width="8" height="8" fill="#2f3437" opacity="0.56"/>
+<text x="278" y="430" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="start">Kotlin 1</text>
+<rect x="361.6" y="422" width="8" height="8" fill="#2f3437" opacity="0.42"/>
+<text x="375.6" y="430" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="start">TypeScript 1</text>
+<rect x="488" y="422" width="8" height="8" fill="#2f3437" opacity="0.3"/>
+<text x="502" y="430" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6e6e6e" font-weight="400" text-anchor="start">HTML 1</text>
+<line x1="40" y1="442" x2="920" y2="442" stroke="#e6e6e6" stroke-width="1"/>
+</svg>

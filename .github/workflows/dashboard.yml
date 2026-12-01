@@ -7,6 +7,8 @@ on:
     paths-ignore: ["*.dark.svg", "*.light.svg"]
 jobs:
   generate:
+    # skip the bot's own commits (which contain the marker) to avoid loops
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[Skip GitHub Action]')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -17,6 +19,6 @@ jobs:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update dashboard SVGs [Skip GitHub Action]"
+          commit_message: "Update dashboard [Skip GitHub Action]"
           commit_user_name: "dashboard-bot"
           commit_user_email: "dashboard-bot@users.noreply.github.com"
