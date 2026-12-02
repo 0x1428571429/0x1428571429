@@ -45,16 +45,13 @@ function buildTop(d, theme, { static: isStatic } = {}) {
   const c = PAL[theme];
   let s = svgOpen(460);
 
-  // cyclic-number motif: 6 lines of 6 digits — the numbers themselves form a square block
+  // cyclic-number motif: 6 lines × 6 digits, sized to form a true visual square
   const digits = ['142857','285714','428571','571428','714285','857142'];
-  s += t(RIGHT, 30, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
-  const MGX = RIGHT - 84, MGY = 52, MLH = 17;
+  s += t(RIGHT, 28, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
+  const DFS = 14, DLS = 6, MLH = 13;           // width ≈ 6*8.4 + 5*6 = 80.4, height ≈ 5*13 + 14 = 79
+  const MGY = 46;
   digits.forEach((num,i)=>{
-    // stagger the first digit of each line by its multiplier to reveal the rotation
-    const shift = i;                          // 0..5
-    const rotated = num.slice(shift) + num.slice(0, shift);
-    // keep canonical rotation: line i is i+1 × 142857, already stored in digits[]
-    s += t(MGX, MGY + i*MLH, num, {fs:14, fill:c.dim, anchor:'end', ls:3});
+    s += t(RIGHT, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
 
   s += t(P, 78, d.handle, {fs:36, fill:c.ink, weight:600, ls:-0.5});
