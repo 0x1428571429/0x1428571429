@@ -207,8 +207,6 @@ async function main() {
   </picture>
 </a>
 
-${md.trimEnd()}
-
 <a href="https://github.com/${USER}?tab=repositories" target="_blank">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dash-bottom.dark.svg">

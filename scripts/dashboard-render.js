@@ -6,7 +6,10 @@
 // viewBox width == GitHub content box width, so x=0 maps exactly onto the
 // markdown text left edge (image is displayed at width:100%). No internal
 // side padding => SVG rows and native markdown line up on GitHub.
-const W = 960, P = 0, RIGHT = W - P;
+// viewBox width = GitHub content box width (padding kept for consistent internal layout).
+// SVG inner side padding is retained so elements (stats bars, language bars, masthead)
+// sit at the same relative positions in both dark/light and across renders.
+const W = 960, P = 40, RIGHT = W - P;
 const MONO = "ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace";
 
 const PAL = {
