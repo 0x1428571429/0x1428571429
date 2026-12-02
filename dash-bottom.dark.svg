@@ -1,67 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="956" viewBox="0 0 960 956" role="img" aria-label="0x142857 developer dashboard">
 <text x="40" y="44" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Latest writing</text>
-<text x="920" y="44" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="end">time-friend.com</text>
-<text x="40" y="74" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-24</text>
+<text x="920" y="44" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">time-friend.com</text>
+<text x="40" y="74" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-24</text>
 <text x="132" y="74" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Switch Emulation on a Snapdragon 8 Gen 2 Handheld: Why a Bigger Memory Layout Is Less Stable</text>
-<text x="40" y="101" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-20</text>
+<text x="40" y="101" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-20</text>
 <text x="132" y="101" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Why Eden's Stable and Nightly Saves Don't Line Up: Profile IDs and Byte-Reversed UIDs</text>
-<text x="40" y="128" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-16</text>
+<text x="40" y="128" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-16</text>
 <text x="132" y="128" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Extracting Switch Saves from an emuMMC Image: Non-Standard AES-XTS, FAT32 and DISF</text>
-<text x="40" y="155" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-08</text>
+<text x="40" y="155" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-08</text>
 <text x="132" y="155" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Media Data Management for a Handheld Launcher: SteamGridDB Covers, Image Specs and Metadata</text>
 <text x="132" y="173" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Sources</text>
-<text x="40" y="200" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-05</text>
+<text x="40" y="200" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-05</text>
 <text x="132" y="200" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Eden Resets Its Config After Every Crash: The Non-Atomic Write in Its C++ Source</text>
-<text x="40" y="227" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-02</text>
+<text x="40" y="227" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-02</text>
 <text x="132" y="227" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Why One Simple Loop Drives Every Coding Agent</text>
-<text x="40" y="254" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-01</text>
+<text x="40" y="254" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-09-01</text>
 <text x="132" y="254" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">How Fees Work on Midnight: DUST Explained Against TRON's Energy</text>
-<text x="40" y="281" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-08-30</text>
+<text x="40" y="281" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-08-30</text>
 <text x="132" y="281" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">From the '1 TPS' Joke to 'Unlimited Scaling': What Cardano Actually Changed</text>
 <line x1="40" y1="297" x2="920" y2="297" stroke="#262626" stroke-width="1"/>
 <text x="40" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Recent activity</text>
-<text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="end">last 18 days</text>
+<text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">last 18 days</text>
 <text x="40" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">0x1428571429</text>
-<text x="190" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">4 pushes</text>
-<text x="920" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="end">11h ago</text>
+<text x="190" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">4 pushes</text>
+<text x="920" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">11h ago</text>
 <text x="40" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">moonlight-dual</text>
-<text x="190" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">11 pushes · 1 release · 2 branches</text>
-<text x="920" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="end">17d ago</text>
+<text x="190" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">11 pushes · 1 release · 2 branches</text>
+<text x="920" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">17d ago</text>
 <line x1="40" y1="408" x2="920" y2="408" stroke="#262626" stroke-width="1"/>
 <text x="40" y="446" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Recent stars</text>
-<text x="40" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">3d ago</text>
+<text x="40" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">3d ago</text>
 <text x="132" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">ZiZc3/VI-Patch</text>
-<text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">9d ago</text>
+<text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">9d ago</text>
 <text x="132" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">EL4CTEO/fast-anything</text>
-<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">10d ago</text>
+<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">10d ago</text>
 <text x="132" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">yetone/magpie</text>
-<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">22d ago</text>
+<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">22d ago</text>
 <text x="132" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">HKUDS/CLI-Anything</text>
-<text x="40" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-10-05</text>
+<text x="40" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-10-05</text>
 <text x="132" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Droid-Deck/DroidDeck</text>
-<text x="40" y="611" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-29</text>
+<text x="40" y="611" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-29</text>
 <text x="132" y="611" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">iisu-network/iiSU</text>
-<text x="40" y="638" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
+<text x="40" y="638" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
 <text x="132" y="638" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">0x1428571429/English-for-Software-Product-Development</text>
-<text x="40" y="665" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
+<text x="40" y="665" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
 <text x="132" y="665" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">frappe/books</text>
-<text x="40" y="692" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
+<text x="40" y="692" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
 <text x="132" y="692" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">shanraisshan/claude-code-best-practice</text>
-<text x="40" y="719" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
+<text x="40" y="719" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-07-26</text>
 <text x="132" y="719" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">uheartbeast/youtube-tutorials</text>
 <line x1="40" y1="735" x2="920" y2="735" stroke="#262626" stroke-width="1"/>
 <text x="40" y="773" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Selected repos</text>
-<text x="40" y="803" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">★ 2</text>
+<text x="40" y="803" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">★ 2</text>
 <text x="104" y="803" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">0x1428571429</text>
-<text x="40" y="830" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">★ 1</text>
+<text x="40" y="830" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">★ 1</text>
 <text x="104" y="830" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">English-for-Software-Product-Development</text>
-<text x="40" y="857" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">★ 0</text>
+<text x="40" y="857" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">★ 0</text>
 <text x="104" y="857" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">rushi-guan</text>
-<text x="40" y="884" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">★ 0</text>
+<text x="40" y="884" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">★ 0</text>
 <text x="104" y="884" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Hackintosh-MSI-Z490-Godlike</text>
 <line x1="40" y1="900" x2="920" y2="900" stroke="#262626" stroke-width="1"/>
 <line x1="40" y1="918" x2="920" y2="918" stroke="#262626" stroke-width="1"/>
-<text x="40" y="934" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e8e8e8" font-weight="400" text-anchor="start">~/0x142857</text>
-<text x="125.99999999999999" y="934" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="start">·  UTC+4  ·  127.0.0.1</text>
-<text x="920" y="934" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8590" font-weight="400" text-anchor="end">built 2026-12-02</text>
+<text x="40" y="934" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">~/0x142857</text>
+<text x="138" y="934" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">·  UTC+4  ·  127.0.0.1</text>
+<text x="920" y="934" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">built 2026-12-02</text>
 </svg>
