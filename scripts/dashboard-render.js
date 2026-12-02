@@ -47,13 +47,15 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   s += t(P, 40, `github.com/${d.full}  ·  since ${d.since}`, {fs:12, fill:c.faint, ls:0.3});
   const mult = [[1,'142857'],[2,'285714'],[3,'428571'],[4,'571428'],[5,'714285'],[6,'857142']];
-  s += t(RIGHT, 40, '1/7 = 0.142857…', {fs:10, fill:c.faint, anchor:'end', ls:0.5});
-  mult.forEach((m,i)=>{ s += t(RIGHT-80,62+i*15,`×${m[0]}`,{fs:12,fill:c.faint,anchor:'end'}); s += t(RIGHT,62+i*15,m[1],{fs:12,fill:c.dim,anchor:'end',ls:1}); });
+  s += t(RIGHT, 40, '1/7 = 0.142857…', {fs:11, fill:c.faint, anchor:'end', ls:0.5});
+  mult.forEach((m,i)=>{ s += t(RIGHT-80,62+i*15,`×${m[0]}`,{fs:11,fill:c.faint,anchor:'end'}); s += t(RIGHT,62+i*15,m[1],{fs:11,fill:c.dim,anchor:'end',ls:1}); });
 
   s += t(P, 78, d.handle, {fs:36, fill:c.ink, weight:600, ls:-0.5});
   s += t(P, 104, d.role, {fs:14, fill:c.dim});
 
-  const TL=d.tagline, TLFS=20, TLX=P, TLY=138, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.5),curH=24,curY=TLY-19;
+  const TL=(d.quote && d.quote.en) || d.tagline;
+  const TLFS = twidth(TL, 18) > (RIGHT - P - 24) ? 15 : 18;
+  const TLX=P, TLY=138, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
   if (isStatic) {
     s += t(TLX,TLY,TL,{fs:TLFS,fill:c.ink});
     s += `<rect x="${TLX+TLW+2}" y="${curY}" width="${curW}" height="${curH}" fill="${c.ink}"/>\n`;
@@ -76,19 +78,19 @@ function buildTop(d, theme, { static: isStatic } = {}) {
   s += rule(c,164);
   const cN=(RIGHT-P)/d.stats.length;
   d.stats.forEach((st,i)=>{ const x=P+i*cN; if(i)s+=`<line x1="${x}" y1="182" x2="${x}" y2="222" stroke="${c.rule}" stroke-width="1"/>\n`;
-    s += t(x+(i?16:0),203,st[1],{fs:22,fill:c.ink,weight:600}); s += t(x+(i?16:0),224,st[0],{fs:11,fill:c.dim,ls:0.3}); });
+    s += t(x+(i?16:0),202,st[1],{fs:24,fill:c.ink,weight:600}); s += t(x+(i?16:0),224,st[0],{fs:12,fill:c.dim,ls:0.3}); });
   s += rule(c,244);
 
   // this year (4-up)
   s += t(P, 272, 'this year', {fs:12, fill:c.faint, ls:0.4});
-  s += t(RIGHT, 272, 'from public contributions', {fs:11, fill:c.faint, anchor:'end'});
+  s += t(RIGHT, 272, 'from public contributions', {fs:12, fill:c.faint, anchor:'end'});
   const c4=(RIGHT-P)/4;
   d.year.forEach((st,i)=>{ const x=P+i*c4; if(i)s+=`<line x1="${x}" y1="286" x2="${x}" y2="320" stroke="${c.rule}" stroke-width="1"/>\n`;
-    s += t(x+(i?16:0),312,st[1],{fs:22,fill:c.ink,weight:600}); s += t(x+(i?16:0),331,st[0],{fs:11,fill:c.dim,ls:0.3}); });
+    s += t(x+(i?16:0),311,st[1],{fs:24,fill:c.ink,weight:600}); s += t(x+(i?16:0),331,st[0],{fs:12,fill:c.dim,ls:0.3}); });
   s += rule(c,348);
 
   // languages
-  s += t(P, 384, 'Languages', {fs:17, fill:c.ink, weight:600});
+  s += t(P, 384, 'Languages', {fs:16, fill:c.ink, weight:600});
   s += t(RIGHT, 384, 'primary language across public repos', {fs:12, fill:c.faint, anchor:'end'});
   const total=d.langs.reduce((a,l)=>a+l[1],0)||1, barY=400, barH=10, gap=3, usable=(RIGHT-P)-gap*(d.langs.length-1), ops=[0.92,0.74,0.56,0.42,0.3];
   let bx=P; d.langs.forEach((l,i)=>{ const w=usable*l[1]/total; s+=`<rect x="${bx.toFixed(1)}" y="${barY}" width="${w.toFixed(1)}" height="${barH}" fill="${c.ink}" opacity="${ops[i]||0.3}"/>\n`; bx+=w+gap; });
@@ -105,7 +107,7 @@ function buildBottom(d, theme) {
   let y = 44;
 
   // Latest writing (text only; no links — keeps SVG scaling consistent on GitHub)
-  s += t(P, y, 'Latest writing', {fs:17, fill:c.ink, weight:600});
+  s += t(P, y, 'Latest writing', {fs:16, fill:c.ink, weight:600});
   s += t(RIGHT, y, 'time-friend.com', {fs:12, fill:c.faint, anchor:'end'});
   y += 30;
   (d.articles || []).forEach(([date,title])=>{
@@ -118,12 +120,12 @@ function buildBottom(d, theme) {
 
   // Recent activity
   let ay = yr + 38;
-  s += t(P, ay, 'Recent activity', {fs:17, fill:c.ink, weight:600});
+  s += t(P, ay, 'Recent activity', {fs:16, fill:c.ink, weight:600});
   s += t(RIGHT, ay, d.activityWindow || 'last 20 days', {fs:12, fill:c.faint, anchor:'end'});
   ay += 30;
   d.activity.forEach(([repo,sum,ago])=>{
     s += t(P, ay, repo, {fs:14, fill:c.ink});
-    s += t(P + Math.max(twidth(repo,14)+18, 150), ay, sum, {fs:13, fill:c.dim});
+    s += t(P + Math.max(twidth(repo,14)+18, 150), ay, sum, {fs:12, fill:c.dim});
     s += t(RIGHT, ay, ago, {fs:12, fill:c.faint, anchor:'end'});
     ay += ROW;
   });
@@ -131,30 +133,24 @@ function buildBottom(d, theme) {
 
   // Recent stars
   let sy = yr + 38;
-  s += t(P, sy, 'Recent stars', {fs:17, fill:c.ink, weight:600});
+  s += t(P, sy, 'Recent stars', {fs:16, fill:c.ink, weight:600});
   sy += 30;
   d.stars.forEach(([ago,repo])=>{ s += t(P, sy, ago, {fs:12, fill:c.faint}); s += t(textX, sy, repo, {fs:14, fill:c.ink}); sy += ROW; });
   yr = sy - ROW + 16; s += rule(c,yr);
 
   // Selected repos
   let py = yr + 38;
-  s += t(P, py, 'Selected repos', {fs:17, fill:c.ink, weight:600});
+  s += t(P, py, 'Selected repos', {fs:16, fill:c.ink, weight:600});
   py += 30;
-  d.projects.forEach(([star,name])=>{ s += t(P, py, `★ ${star}`, {fs:13, fill:c.faint}); s += t(P+64, py, name, {fs:14, fill:c.ink}); py += ROW; });
+  d.projects.forEach(([star,name])=>{ s += t(P, py, `★ ${star}`, {fs:12, fill:c.faint}); s += t(P+64, py, name, {fs:14, fill:c.ink}); py += ROW; });
   yr = py - ROW + 16; s += rule(c,yr);
 
-  // footer quote
-  const fy = yr + 34;
-  s += t(P, fy, `“${d.quote.en}”`, {fs:13, fill:c.dim});
-  s += t(RIGHT, fy, `—— ${d.quote.by}`, {fs:11, fill:c.faint, anchor:'end'});
-  s += t(P, fy+20, d.quote.zh, {fs:13, fill:c.faint});
-
   // statusline
-  const sty = fy + 46;
+  const sty = yr + 34;
   s += rule(c, sty - 16);
-  s += t(P, sty, '~/0x142857', {fs:11, fill:c.ink});
-  s += t(P + twidth('~/0x142857',11) + 14, sty, `·  coding ${Number(d.daysCoding).toLocaleString('en-US')}d  ·  UTC+4  ·  127.0.0.1  ·  daily build`, {fs:11, fill:c.faint});
-  s += t(RIGHT, sty, `built ${d.built}`, {fs:11, fill:c.faint, anchor:'end'});
+  s += t(P, sty, '~/0x142857', {fs:12, fill:c.ink});
+  s += t(P + twidth('~/0x142857',12) + 14, sty, '·  UTC+4  ·  127.0.0.1', {fs:12, fill:c.faint});
+  s += t(RIGHT, sty, `built ${d.built}`, {fs:12, fill:c.faint, anchor:'end'});
   const H = sty + 22;
   s = s.replace(/height="980"/, `height="${H}"`).replace(/viewBox="0 0 960 980"/, `viewBox="0 0 960 ${H}"`);
   s += `</svg>`; return s;

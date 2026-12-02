@@ -175,7 +175,7 @@ async function main() {
     handle: NAME, full: USER, since: createdYear || '2014',
     role: 'Software engineer. Writes about emulation, on-chain systems, and coding agents.',
     tagline: 'There is no place like 127.0.0.1',
-    stats: [['stars', fmt(totalStars)], ['repos', fmt(user ? user.public_repos : repos.length)], ['followers', fmt(user ? user.followers : 0)], ['following', fmt(user ? user.following : 0)]],
+    stats: [['stars', fmt(totalStars)], ['repos', fmt(user ? user.public_repos : repos.length)], ['followers', fmt(user ? user.followers : 0)], ['coding days', fmt(daysCoding || 0)]],
     year: contributionStats(contributions),
     langs, activity, activityWindow,
     stars: starRows.length ? starRows : [['—', 'no recent stars']],
