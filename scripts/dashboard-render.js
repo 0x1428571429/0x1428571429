@@ -47,12 +47,10 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   // cyclic-number motif: 6 lines × 6 digits, sized to form a true visual square
   const digits = ['142857','285714','428571','571428','714285','857142'];
-  s += t(RIGHT + 0.3, 28, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
-  const DFS = 14, DLS = 6, MLH = 13;           // width ≈ 6*8.4 + 5*6 = 80.4, height ≈ 5*13 + 14 = 79
-  const MGY = 46;
+  // Move caption down to sit right above the digit block (MGY - MLH)
+  const MGY = 46, MLH = 13, DFS = 14, DLS = 6;
+  s += t(RIGHT + 0.3, MGY - MLH, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
   digits.forEach((num,i)=>{
-    // letter-spacing adds trailing space after the last glyph; shift x by DLS
-    // so the visible right edge lands exactly on RIGHT, aligned with the caption
     s += t(RIGHT + DLS, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
 
@@ -152,11 +150,9 @@ function buildBottom(d, theme) {
   yr = py - ROW + 16; s += rule(c,yr);
 
   // statusline
-  const sty = yr + 34;
-  s += rule(c, sty - 16);
+  const sty = yr + 28;
   s += t(P, sty, '~/0x142857', {fs:14, fill:c.ink});
   s += t(P + twidth('~/0x142857',14) + 14, sty, '·  UTC+4  ·  127.0.0.1', {fs:14, fill:c.faint});
-  s += t(RIGHT, sty, `built ${d.built}`, {fs:14, fill:c.faint, anchor:'end'});
   const H = sty + 22;
   s = s.replace(/height="980"/, `height="${H}"`).replace(/viewBox="0 0 960 980"/, `viewBox="0 0 960 ${H}"`);
   s += `</svg>`; return s;
