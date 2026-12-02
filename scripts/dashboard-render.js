@@ -47,17 +47,18 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   // cyclic-number motif: 6 lines × 6 digits forming a visual square, no caption
   const digits = ['142857','285714','428571','571428','714285','857142'];
-  const MGY = 33, MLH = 13, DFS = 14, DLS = 6;   // first line at y=33 (where caption was)
+  const MGY = 20, MLH = 13, DFS = 14, DLS = 6;   // top-aligned
   digits.forEach((num,i)=>{
     s += t(RIGHT + DLS, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
 
-  s += t(P, 78, d.handle, {fs:36, fill:c.ink, weight:600, ls:-0.5});
-  s += t(P, 104, d.role, {fs:14, fill:c.dim});
+  // Handle aligned with first digit line (MGY=20)
+  s += t(P, MGY + 12, d.handle, {fs:36, fill:c.ink, weight:600, ls:-0.5});
+  s += t(P, MGY + 38, d.role, {fs:14, fill:c.dim});
 
   const TL=(d.quote && d.quote.en) || d.tagline;
   const TLFS = twidth(TL, 18) > (RIGHT - P - 24) ? 15 : 18;
-  const TLX=P, TLY=138, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
+  const TLX=P, TLY=108, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
   if (isStatic) {
     s += t(TLX,TLY,TL,{fs:TLFS,fill:c.ink});
     s += `<rect x="${TLX+TLW+2}" y="${curY}" width="${curW}" height="${curH}" fill="${c.ink}"/>\n`;
