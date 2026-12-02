@@ -47,11 +47,13 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   // cyclic-number motif: 6 lines × 6 digits, sized to form a true visual square
   const digits = ['142857','285714','428571','571428','714285','857142'];
-  s += t(RIGHT, 28, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
+  s += t(RIGHT + 0.3, 28, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
   const DFS = 14, DLS = 6, MLH = 13;           // width ≈ 6*8.4 + 5*6 = 80.4, height ≈ 5*13 + 14 = 79
   const MGY = 46;
   digits.forEach((num,i)=>{
-    s += t(RIGHT, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
+    // letter-spacing adds trailing space after the last glyph; shift x by DLS
+    // so the visible right edge lands exactly on RIGHT, aligned with the caption
+    s += t(RIGHT + DLS, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
 
   s += t(P, 78, d.handle, {fs:36, fill:c.ink, weight:600, ls:-0.5});
