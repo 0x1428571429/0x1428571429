@@ -58,7 +58,7 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   const TL=(d.quote && d.quote.en) || d.tagline;
   const TLFS = twidth(TL, 18) > (RIGHT - P - 24) ? 15 : 18;
-  const TLX=P, TLY=108, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
+  const TLX=P, TLY = MGY + 5*MLH + 1, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
   if (isStatic) {
     s += t(TLX,TLY,TL,{fs:TLFS,fill:c.ink});
     s += `<rect x="${TLX+TLW+2}" y="${curY}" width="${curW}" height="${curH}" fill="${c.ink}"/>\n`;
