@@ -1,11 +1,11 @@
 'use strict';
 // Daily generator for the 0x142857 profile dashboard.
-// Fetches GitHub + blog data, renders dash-top / dash-bottom SVGs and the
-// clickable "Latest writing" markdown block inside README.md.
+// Fetches GitHub + blog data, renders dash-top / dash-bottom SVGs and
+// updates the README block between DASH markers.
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
-const { buildTop, buildBottom, writingMarkdown } = require('./dashboard-render');
+const { buildTop, buildBottom } = require('./dashboard-render');
 
 const TOKEN = process.env.METRICS_TOKEN || '';
 const USER = '0x1428571429';
@@ -192,8 +192,6 @@ async function main() {
   write('dash-top.light.svg', buildTop(data, 'light'));
   write('dash-bottom.dark.svg', buildBottom(data, 'dark'));
   write('dash-bottom.light.svg', buildBottom(data, 'light'));
-  const md = writingMarkdown(data);
-  write('writing.md', md);
 
   // update README between markers
   const readmePath = path.join(ROOT, 'README.md');

@@ -97,24 +97,37 @@ function buildTop(d, theme, { static: isStatic } = {}) {
   s += `</svg>`; return s;
 }
 
-// activity + stars + repos + quote + statusline
+// latest writing + activity + stars + repos + quote + statusline
 function buildBottom(d, theme) {
   const c = PAL[theme];
-  let s = svgOpen(740);
+  let s = svgOpen(980);
   const ROW=27, textX = P + 92;
   let y = 44;
 
-  // Recent activity
-  s += t(P, y, 'Recent activity', {fs:17, fill:c.ink, weight:600});
-  s += t(RIGHT, y, d.activityWindow || 'last 20 days', {fs:12, fill:c.faint, anchor:'end'});
+  // Latest writing (text only; no links — keeps SVG scaling consistent on GitHub)
+  s += t(P, y, 'Latest writing', {fs:17, fill:c.ink, weight:600});
+  s += t(RIGHT, y, 'time-friend.com', {fs:12, fill:c.faint, anchor:'end'});
   y += 30;
-  d.activity.forEach(([repo,sum,ago])=>{
-    s += t(P, y, repo, {fs:14, fill:c.ink});
-    s += t(P + Math.max(twidth(repo,14)+18, 150), y, sum, {fs:13, fill:c.dim});
-    s += t(RIGHT, y, ago, {fs:12, fill:c.faint, anchor:'end'});
-    y += ROW;
+  (d.articles || []).forEach(([date,title])=>{
+    const lines = wrapPx(title, RIGHT - textX, 14, 2);
+    s += t(P, y, date, {fs:12, fill:c.faint});
+    lines.forEach((ln,li)=> s += t(textX, y + li*18, ln, {fs:14, fill:c.ink}));
+    y += (lines.length - 1) * 18 + ROW;
   });
   let yr = y - ROW + 16; s += rule(c,yr);
+
+  // Recent activity
+  let ay = yr + 38;
+  s += t(P, ay, 'Recent activity', {fs:17, fill:c.ink, weight:600});
+  s += t(RIGHT, ay, d.activityWindow || 'last 20 days', {fs:12, fill:c.faint, anchor:'end'});
+  ay += 30;
+  d.activity.forEach(([repo,sum,ago])=>{
+    s += t(P, ay, repo, {fs:14, fill:c.ink});
+    s += t(P + Math.max(twidth(repo,14)+18, 150), ay, sum, {fs:13, fill:c.dim});
+    s += t(RIGHT, ay, ago, {fs:12, fill:c.faint, anchor:'end'});
+    ay += ROW;
+  });
+  yr = ay - ROW + 16; s += rule(c,yr);
 
   // Recent stars
   let sy = yr + 38;
@@ -143,7 +156,7 @@ function buildBottom(d, theme) {
   s += t(P + twidth('~/0x142857',11) + 14, sty, `·  coding ${Number(d.daysCoding).toLocaleString('en-US')}d  ·  UTC+4  ·  127.0.0.1  ·  daily build`, {fs:11, fill:c.faint});
   s += t(RIGHT, sty, `built ${d.built}`, {fs:11, fill:c.faint, anchor:'end'});
   const H = sty + 22;
-  s = s.replace('height="740"', `height="${H}"`).replace('viewBox="0 0 960 740"', `viewBox="0 0 960 ${H}"`);
+  s = s.replace(/height="980"/, `height="${H}"`).replace(/viewBox="0 0 960 980"/, `viewBox="0 0 960 ${H}"`);
   s += `</svg>`; return s;
 }
 
