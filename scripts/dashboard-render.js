@@ -45,16 +45,16 @@ function buildTop(d, theme, { static: isStatic } = {}) {
   const c = PAL[theme];
   let s = svgOpen(460);
 
-  // cyclic-number motif: square 3x2 grid of 1/7 rotations, longer decimal in caption
-  const mult = [[1,'142857'],[2,'285714'],[3,'428571'],[4,'571428'],[5,'714285'],[6,'857142']];
-  s += t(RIGHT, 27, '1 ÷ 7 = 0.142857142857…', {fs:14, fill:c.faint, anchor:'end', ls:0.4});
-  const GX = RIGHT - 126, GY = 54, CELL = 62;   // square 3x2 grid, 14px digits
-  mult.forEach((m,i)=>{
-    const col = i % 2, row = Math.floor(i / 2);
-    const gx = GX + col*CELL, gy = GY + row*42;
-    s += `<rect x="${gx}" y="${gy-16}" width="59" height="38" rx="2" fill="none" stroke="${c.dim}" stroke-opacity="0.45" stroke-width="1"/>\n`;
-    s += t(gx+29.5, gy, `×${m[0]}`, {fs:14, fill:c.faint, anchor:'middle'});
-    s += t(gx+29.5, gy+17, m[1], {fs:14, fill:c.ink, anchor:'middle', ls:0.3});
+  // cyclic-number motif: 6 lines of 6 digits — the numbers themselves form a square block
+  const digits = ['142857','285714','428571','571428','714285','857142'];
+  s += t(RIGHT, 30, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
+  const MGX = RIGHT - 84, MGY = 52, MLH = 17;
+  digits.forEach((num,i)=>{
+    // stagger the first digit of each line by its multiplier to reveal the rotation
+    const shift = i;                          // 0..5
+    const rotated = num.slice(shift) + num.slice(0, shift);
+    // keep canonical rotation: line i is i+1 × 142857, already stored in digits[]
+    s += t(MGX, MGY + i*MLH, num, {fs:14, fill:c.dim, anchor:'end', ls:3});
   });
 
   s += t(P, 78, d.handle, {fs:36, fill:c.ink, weight:600, ls:-0.5});
