@@ -47,7 +47,8 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   // cyclic-number motif: 7 lines × 7 digits forming a visual square
   const digits = ['1428571','2857142','4285714','5714285','7142857','8571428','1428571'];
-  const MGY = 20, MLH = 13, DFS = 14, DLS = 5;   // 7*8.4 + 6*5 = 88.8, 6*13 + 14 = 92
+  const MGY = 20, DFS = 14, DLS = 6;
+  const MLH = (7 * DFS * 0.6 + 6 * DLS - DFS) / 6; // 94.8 / 6? No: (w - fs) / (n-1) = (94.8-14)/6 = 13.4667
   digits.forEach((num,i)=>{
     s += t(RIGHT + DLS, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
