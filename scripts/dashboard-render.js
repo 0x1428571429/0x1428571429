@@ -45,9 +45,9 @@ function buildTop(d, theme, { static: isStatic } = {}) {
   const c = PAL[theme];
   let s = svgOpen(460);
 
-  // cyclic-number motif: 6 lines × 6 digits forming a visual square, no caption
-  const digits = ['142857','285714','428571','571428','714285','857142'];
-  const MGY = 20, MLH = 13, DFS = 14, DLS = 6;   // top-aligned
+  // cyclic-number motif: 7 lines × 7 digits forming a visual square
+  const digits = ['1428571','2857142','4285714','5714285','7142857','8571428','1428571'];
+  const MGY = 20, MLH = 13, DFS = 14, DLS = 5;   // 7*8.4 + 6*5 = 88.8, 6*13 + 14 = 92
   digits.forEach((num,i)=>{
     s += t(RIGHT + DLS, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
@@ -58,7 +58,7 @@ function buildTop(d, theme, { static: isStatic } = {}) {
 
   const TL=(d.quote && d.quote.en) || d.tagline;
   const TLFS = twidth(TL, 18) > (RIGHT - P - 24) ? 15 : 18;
-  const TLX=P, TLY = MGY + 5*MLH + 1, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
+  const TLX=P, TLY = MGY + 6*MLH + 1, TLW=twidth(TL,TLFS), curW=Math.round(TLFS*0.55),curH=Math.round(TLFS*1.2),curY=TLY-Math.round(TLFS*0.95);
   if (isStatic) {
     s += t(TLX,TLY,TL,{fs:TLFS,fill:c.ink});
     s += `<rect x="${TLX+TLW+2}" y="${curY}" width="${curW}" height="${curH}" fill="${c.ink}"/>\n`;

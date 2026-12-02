@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-label="0x142857 developer dashboard">
-<text x="926" y="20" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="end" letter-spacing="6">142857</text>
-<text x="926" y="33" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="6">285714</text>
-<text x="926" y="46" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="6">428571</text>
-<text x="926" y="59" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="6">571428</text>
-<text x="926" y="72" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="6">714285</text>
-<text x="926" y="85" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="6">857142</text>
+<text x="925" y="20" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="end" letter-spacing="5">1428571</text>
+<text x="925" y="33" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="5">2857142</text>
+<text x="925" y="46" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="5">4285714</text>
+<text x="925" y="59" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="5">5714285</text>
+<text x="925" y="72" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="5">7142857</text>
+<text x="925" y="85" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="5">8571428</text>
+<text x="925" y="98" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="end" letter-spacing="5">1428571</text>
 <text x="40" y="32" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="36" fill="#2f3437" font-weight="600" text-anchor="start" letter-spacing="-0.5">0x142857</text>
 <text x="40" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start">Software engineer. Writes about emulation, on-chain systems, and coding agents.</text>
 <style>
@@ -15,9 +16,9 @@
   @keyframes tlblink{0%,100%{opacity:1}50%{opacity:0}}
   @media (prefers-reduced-motion:reduce){.tlreveal{animation:none;width:680.4000000000009px}.tlcur{animation:none;transform:translateX(682.4000000000009px)}}
 </style>
-<defs><clipPath id="tlclip"><rect class="tlreveal" x="40" y="62" width="0" height="30"/></clipPath></defs>
-<text x="40" y="86" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#2f3437" clip-path="url(#tlclip)">I have not failed. I've just found 10,000 ways that won't work.</text>
-<rect class="tlcur" x="40" y="69" width="10" height="22" fill="#2f3437"/>
+<defs><clipPath id="tlclip"><rect class="tlreveal" x="40" y="75" width="0" height="30"/></clipPath></defs>
+<text x="40" y="99" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#2f3437" clip-path="url(#tlclip)">I have not failed. I've just found 10,000 ways that won't work.</text>
+<rect class="tlcur" x="40" y="82" width="10" height="22" fill="#2f3437"/>
 <line x1="40" y1="164" x2="920" y2="164" stroke="#e6e6e6" stroke-width="1"/>
 <text x="40" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#2f3437" font-weight="600" text-anchor="start">4</text>
 <text x="40" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start" letter-spacing="0.3">stars</text>
