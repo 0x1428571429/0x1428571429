@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-label="0x142857 developer dashboard">
-<text x="920.3" y="33" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end" letter-spacing="0.3">142857 · the repeating cycle of 1/7</text>
-<text x="926" y="46" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="end" letter-spacing="6">142857</text>
-<text x="926" y="59" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">285714</text>
-<text x="926" y="72" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">428571</text>
-<text x="926" y="85" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">571428</text>
-<text x="926" y="98" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">714285</text>
-<text x="926" y="111" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">857142</text>
+<text x="926" y="33" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="end" letter-spacing="6">142857</text>
+<text x="926" y="46" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">285714</text>
+<text x="926" y="59" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">428571</text>
+<text x="926" y="72" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">571428</text>
+<text x="926" y="85" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">714285</text>
+<text x="926" y="98" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="end" letter-spacing="6">857142</text>
 <text x="40" y="78" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="36" fill="#e8e8e8" font-weight="600" text-anchor="start" letter-spacing="-0.5">0x142857</text>
 <text x="40" y="104" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">Software engineer. Writes about emulation, on-chain systems, and coding agents.</text>
 <style>
@@ -29,12 +28,12 @@
 <text x="496" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">567</text>
 <text x="496" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">followers</text>
 <line x1="700" y1="182" x2="700" y2="222" stroke="#262626" stroke-width="1"/>
-<text x="716" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">4,435</text>
+<text x="716" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">4,436</text>
 <text x="716" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">coding days</text>
 <line x1="40" y1="244" x2="920" y2="244" stroke="#262626" stroke-width="1"/>
 <text x="40" y="272" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start" letter-spacing="0.4">this year</text>
 <text x="920" y="272" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">from public contributions</text>
-<text x="40" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">3,114</text>
+<text x="40" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">3,127</text>
 <text x="40" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">contributions</text>
 <line x1="260" y1="286" x2="260" y2="320" stroke="#262626" stroke-width="1"/>
 <text x="276" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">77d</text>

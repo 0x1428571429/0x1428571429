@@ -45,11 +45,9 @@ function buildTop(d, theme, { static: isStatic } = {}) {
   const c = PAL[theme];
   let s = svgOpen(460);
 
-  // cyclic-number motif: 6 lines × 6 digits, sized to form a true visual square
+  // cyclic-number motif: 6 lines × 6 digits forming a visual square, no caption
   const digits = ['142857','285714','428571','571428','714285','857142'];
-  // Move caption down to sit right above the digit block (MGY - MLH)
-  const MGY = 46, MLH = 13, DFS = 14, DLS = 6;
-  s += t(RIGHT + 0.3, MGY - MLH, '142857 · the repeating cycle of 1/7', {fs:14, fill:c.faint, anchor:'end', ls:0.3});
+  const MGY = 33, MLH = 13, DFS = 14, DLS = 6;   // first line at y=33 (where caption was)
   digits.forEach((num,i)=>{
     s += t(RIGHT + DLS, MGY + i*MLH, num, {fs:DFS, fill:i===0?c.ink:c.dim, anchor:'end', ls:DLS});
   });
