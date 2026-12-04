@@ -20,22 +20,22 @@
 <text x="132" y="281" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">Why One Simple Loop Drives Every Coding Agent</text>
 <line x1="40" y1="297" x2="920" y2="297" stroke="#e6e6e6" stroke-width="1"/>
 <text x="40" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#2f3437" font-weight="600" text-anchor="start">Recent activity</text>
-<text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="end">last 19 days</text>
+<text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="end">last 20 days</text>
 <text x="40" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">0x1428571429</text>
-<text x="190" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start">9 pushes</text>
-<text x="920" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="end">21h ago</text>
+<text x="190" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start">16 pushes</text>
+<text x="920" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="end">1d ago</text>
 <text x="40" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">moonlight-dual</text>
-<text x="190" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start">11 pushes · 1 release · 2 branches</text>
-<text x="920" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="end">18d ago</text>
+<text x="190" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#6e6e6e" font-weight="400" text-anchor="start">9 pushes · 1 release · 1 branch</text>
+<text x="920" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="end">19d ago</text>
 <line x1="40" y1="408" x2="920" y2="408" stroke="#e6e6e6" stroke-width="1"/>
 <text x="40" y="446" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#2f3437" font-weight="600" text-anchor="start">Recent stars</text>
-<text x="40" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">4d ago</text>
+<text x="40" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">5d ago</text>
 <text x="132" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">ZiZc3/VI-Patch</text>
-<text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">10d ago</text>
+<text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">11d ago</text>
 <text x="132" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">EL4CTEO/fast-anything</text>
-<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">11d ago</text>
+<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">12d ago</text>
 <text x="132" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">yetone/magpie</text>
-<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">23d ago</text>
+<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">24d ago</text>
 <text x="132" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">HKUDS/CLI-Anything</text>
 <text x="40" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#767676" font-weight="400" text-anchor="start">2026-10-05</text>
 <text x="132" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2f3437" font-weight="400" text-anchor="start">Droid-Deck/DroidDeck</text>
