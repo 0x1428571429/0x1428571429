@@ -9,15 +9,15 @@
 <text x="40" y="32" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="36" fill="#e8e8e8" font-weight="600" text-anchor="start" letter-spacing="-0.5">0x142857</text>
 <text x="40" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">Software engineer. Writes about emulation, on-chain systems, and coding agents.</text>
 <style>
-  .tlreveal{width:0;animation:tlr 2.2s steps(48,end) .25s forwards}
-  @keyframes tlr{from{width:0}to{width:518.4000000000004px}}
-  .tlcur{transform:translateX(0);animation:tlm 2.2s steps(48,end) .25s forwards, tlblink .9s step-end 2.45s infinite}
-  @keyframes tlm{from{transform:translateX(0)}to{transform:translateX(520.4000000000004px)}}
+  .tlreveal{width:0;animation:tlr 2.2s steps(57,end) .25s forwards}
+  @keyframes tlr{from{width:0}to{width:615.6000000000007px}}
+  .tlcur{transform:translateX(0);animation:tlm 2.2s steps(57,end) .25s forwards, tlblink .9s step-end 2.45s infinite}
+  @keyframes tlm{from{transform:translateX(0)}to{transform:translateX(617.6000000000007px)}}
   @keyframes tlblink{0%,100%{opacity:1}50%{opacity:0}}
-  @media (prefers-reduced-motion:reduce){.tlreveal{animation:none;width:518.4000000000004px}.tlcur{animation:none;transform:translateX(520.4000000000004px)}}
+  @media (prefers-reduced-motion:reduce){.tlreveal{animation:none;width:615.6000000000007px}.tlcur{animation:none;transform:translateX(617.6000000000007px)}}
 </style>
 <defs><clipPath id="tlclip"><rect class="tlreveal" x="40" y="77.8" width="0" height="30"/></clipPath></defs>
-<text x="40" y="101.8" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e8e8e8" clip-path="url(#tlclip)">The greatest glory is rising every time we fall.</text>
+<text x="40" y="101.8" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e8e8e8" clip-path="url(#tlclip)">Life is what happens when you're busy making other plans.</text>
 <rect class="tlcur" x="40" y="84.8" width="10" height="22" fill="#e8e8e8"/>
 <line x1="40" y1="164" x2="920" y2="164" stroke="#262626" stroke-width="1"/>
 <text x="40" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">4</text>
@@ -29,21 +29,21 @@
 <text x="496" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">567</text>
 <text x="496" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">followers</text>
 <line x1="700" y1="182" x2="700" y2="222" stroke="#262626" stroke-width="1"/>
-<text x="716" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">4,440</text>
+<text x="716" y="202" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">4,441</text>
 <text x="716" y="224" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">coding days</text>
 <line x1="40" y1="244" x2="920" y2="244" stroke="#262626" stroke-width="1"/>
 <text x="40" y="272" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start" letter-spacing="0.4">this year</text>
 <text x="920" y="272" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">from public contributions</text>
-<text x="40" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">3,837</text>
+<text x="40" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">4,346</text>
 <text x="40" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">contributions</text>
 <line x1="260" y1="286" x2="260" y2="320" stroke="#262626" stroke-width="1"/>
-<text x="276" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">81d</text>
+<text x="276" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">82d</text>
 <text x="276" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">current streak</text>
 <line x1="480" y1="286" x2="480" y2="320" stroke="#262626" stroke-width="1"/>
 <text x="496" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">685</text>
 <text x="496" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">best day</text>
 <line x1="700" y1="286" x2="700" y2="320" stroke="#262626" stroke-width="1"/>
-<text x="716" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">146</text>
+<text x="716" y="311" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e8e8e8" font-weight="600" text-anchor="start">147</text>
 <text x="716" y="331" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start" letter-spacing="0.3">active days</text>
 <line x1="40" y1="348" x2="920" y2="348" stroke="#262626" stroke-width="1"/>
 <text x="40" y="384" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Languages</text>
