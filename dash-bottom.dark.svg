@@ -23,7 +23,7 @@
 <text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">recent</text>
 <line x1="40" y1="354" x2="920" y2="354" stroke="#262626" stroke-width="1"/>
 <text x="40" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Recent stars</text>
-<text x="40" y="422" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2d ago</text>
+<text x="40" y="422" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">3d ago</text>
 <text x="132" y="422" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">heygen-com/hyperframes</text>
 <text x="40" y="449" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">3d ago</text>
 <text x="132" y="449" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">rokartur/rscode</text>
@@ -31,9 +31,9 @@
 <text x="132" y="476" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">stablyai/orca</text>
 <text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">17d ago</text>
 <text x="132" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">ZiZc3/VI-Patch</text>
-<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">22d ago</text>
+<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">23d ago</text>
 <text x="132" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">EL4CTEO/fast-anything</text>
-<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">24d ago</text>
+<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">25d ago</text>
 <text x="132" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">yetone/magpie</text>
 <text x="40" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-11-10</text>
 <text x="132" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">HKUDS/CLI-Anything</text>
