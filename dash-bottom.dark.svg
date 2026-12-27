@@ -20,27 +20,27 @@
 <text x="132" y="281" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Progress Decay Starts with a Slower Handoff Chain</text>
 <line x1="40" y1="297" x2="920" y2="297" stroke="#262626" stroke-width="1"/>
 <text x="40" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Recent activity</text>
-<text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">last 4 days</text>
+<text x="920" y="335" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">last 5 days</text>
 <text x="40" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Ason-Chess-Manager</text>
-<text x="209.19999999999996" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">26 pushes · 1 branch · 12 PRs</text>
-<text x="920" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">19h ago</text>
+<text x="209.19999999999996" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">13 pushes · 12 PRs</text>
+<text x="920" y="365" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">1d ago</text>
 <text x="40" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">Ason-Chess-Engine</text>
-<text x="200.79999999999995" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">4 pushes · 1 release · 3 PRs</text>
-<text x="920" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">1d ago</text>
+<text x="200.79999999999995" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">1 release · 3 PRs</text>
+<text x="920" y="392" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">2d ago</text>
 <text x="40" y="419" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">asonchess-releases</text>
 <text x="209.19999999999996" y="419" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#9a9a9a" font-weight="400" text-anchor="start">1 release</text>
-<text x="920" y="419" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">3d ago</text>
+<text x="920" y="419" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="end">4d ago</text>
 <line x1="40" y1="435" x2="920" y2="435" stroke="#262626" stroke-width="1"/>
 <text x="40" y="473" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="start">Recent stars</text>
-<text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2d ago</text>
+<text x="40" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">3d ago</text>
 <text x="132" y="503" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">imskyleen/animate-ui</text>
-<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">12d ago</text>
+<text x="40" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">13d ago</text>
 <text x="132" y="530" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">heygen-com/hyperframes</text>
-<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">13d ago</text>
+<text x="40" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">14d ago</text>
 <text x="132" y="557" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">rokartur/rscode</text>
-<text x="40" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">19d ago</text>
+<text x="40" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">20d ago</text>
 <text x="132" y="584" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">stablyai/orca</text>
-<text x="40" y="611" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">27d ago</text>
+<text x="40" y="611" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">28d ago</text>
 <text x="132" y="611" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">ZiZc3/VI-Patch</text>
 <text x="40" y="638" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7d8590" font-weight="400" text-anchor="start">2026-11-23</text>
 <text x="132" y="638" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8e8e8" font-weight="400" text-anchor="start">EL4CTEO/fast-anything</text>
